@@ -25,7 +25,6 @@ These files exist locally but are not committed or linked from the site:
 
 - `drafts/` - noindex service-page drafts (real estate, roof inspections, construction progress, events) with a shared stylesheet and a draft-notice banner.
 - `louisville-drone-intake.html` - standalone project intake page.
-- `google8431e2432c256f95.html` - Google site-verification file.
 - `Archive/index.html` - archived copy of an earlier homepage.
 
 ### Follow-up
