@@ -19,6 +19,13 @@ This file records notable website changes so future updates can be documented co
 - `index.html` - Replaced the Rail & Industrial card with Construction Progress and Events & Promo cards (four cards, not yet linked to service pages). Rail work is still mentioned in the services intro.
 - `index.html` - Added Jeffersonville, New Albany, and Clarksville, IN to the structured-data `areaServed` list.
 
+### Intake form fix
+
+- `index.html` - Pointed the project intake form at a new Google Apps Script deployment ("Website intake form", ID starting `AKfycbxINjK5k`) (commit `5a419b9`).
+- The previous deployment (`AKfycbwa3se9...`) ran an outdated script version that dropped First Name, Last Name, Business, and Address from submissions. This affected submissions from roughly 2026-11-08 onward.
+- Apps Script now also writes a combined `Name` column to the Submissions sheet.
+- Verified end to end with test submissions: website form → Google Sheet → CRM app.
+
 ### Not yet published
 
 These files exist locally but are not committed or linked from the site:
@@ -29,6 +36,9 @@ These files exist locally but are not committed or linked from the site:
 
 ### Follow-up
 
+- Delete the test submissions (TEST rows) from the sheet and CRM app.
+- After a day, archive the old Apps Script deployments, keeping only "Website intake form".
+- Optional: add a `sendNotificationEmail` function in Apps Script if email alerts are wanted.
 - Confirm the final Southern Indiana and Kentucky service-area list.
 - Decide whether Rail & Industrial needs its own card again.
 - Finalize pricing, package inclusions, photo counts, revisions, and editing options in the service drafts.
