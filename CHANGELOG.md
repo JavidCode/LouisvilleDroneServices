@@ -11,6 +11,7 @@ This file records notable website changes so future updates can be documented co
 ### Updated files
 
 - `privacy.html` - Now covers contact and photo-sharing preferences, aerial footage, the CRM app, airspace authorization, and Cloudflare. Removed the Google Analytics section because analytics is not installed. Effective date updated.
+- `creatorflow-privacy.html` - New privacy policy and data deletion instructions for the CreatorFlow publishing tool, used in its Meta app settings.
 
 ### Follow-up
 
