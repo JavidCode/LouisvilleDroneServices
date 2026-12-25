@@ -2,6 +2,20 @@
 
 This file records notable website changes so future updates can be documented consistently.
 
+## 2026-12-25
+
+### Summary
+
+- Rewrote the privacy policy to match the current intake form and site.
+
+### Updated files
+
+- `privacy.html` - Now covers contact and photo-sharing preferences, aerial footage, the CRM app, airspace authorization, and Cloudflare. Removed the Google Analytics section because analytics is not installed. Effective date updated.
+
+### Follow-up
+
+- Update the policy before adding analytics or any new form or data provider.
+
 ## 2026-12-22
 
 ### Summary
